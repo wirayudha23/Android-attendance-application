@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "871606028457",
+    "firebase_url": "https://pln-magang-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pln-magang",
+    "storage_bucket": "pln-magang.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871606028457:android:bca3a558a6b7243bc001b8",
+        "android_client_info": {
+          "package_name": "com.example.pln"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLEtFVvBO_Uf7bX3PSouYxVzo2e1RShTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
